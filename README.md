@@ -52,7 +52,14 @@ Cole o código no arquivo `Code.gs`.
 
 ### 3. Execute a função
 
-Execute:
+Utilizando a v1:
 
 ```javascript
 enviarAgendaDoDiaPorEmail()
+```
+
+Utilizando a v2:
+```javascript
+enviarAgendaDoDia()
+```
+
